@@ -189,6 +189,15 @@ MB_FIREBIRD_TEST_DB=metabase.fdb \
 clojure -X:dev:drivers:drivers-dev:test:user/firebird-driver
 ```
 
+### Architecture decisions
+
+The non-obvious choices this driver rests on — why there are two drivers, why
+the build needs a Metabase checkout beside it, how temporal breakouts compile —
+are recorded as Architecture Decision Records under [`doc/adr/`](doc/adr/).
+Read [`doc/adr/README.md`](doc/adr/README.md) before a change that touches the
+build, packaging, releases, or how queries compile; it explains when a decision
+earns a record and how to add one.
+
 ## Release notes
 
 ### Version 1.6.8 / 1.7.4-legacy
